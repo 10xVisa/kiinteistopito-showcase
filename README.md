@@ -81,13 +81,15 @@
 ## What it does
 
 - **Maintenance logbook.** Renovations, repairs and services with dates, costs, companies and attachments.
-- **Snap a receipt.** Text is read on the phone and fills in the entry for you to check.
+- **Snap a receipt.** Text is read on the phone and fills in the entry for you to check. Photograph a whole shoebox of papers in one go and approve them one by one.
 - **Reminders that repeat.** Gutters, filters, chimney sweep and waste collection, on time every year.
 - **Know your structures.** Age against the expected service life, and the risk structures typical of your house's era.
 - **Costs and warranties.** Running costs, renovation spending, electricity use and which warranties are still valid.
-- **Import from a spreadsheet.** Fill in a template on a computer and bring everything in at once.
+- **Import from a spreadsheet.** Fill in a template on a computer and bring everything in at once, photos and documents included.
+- **A report for the buyer.** The house's history, appliances and maintenance plan as one PDF.
 - **Private by default.** Data stays on the phone. Encrypted backups when you want them.
-- **Finnish and English**, light and dark themes, adjustable text size.
+- **Finnish and English**, ten colour themes in light and dark, adjustable text size.
+- **Free, with no ads and no account.**
 
 ## Guides on the website
 
@@ -101,6 +103,6 @@
 
 ## Built with
 
-Flutter for Android and iOS from one codebase · on-device OCR (Google ML Kit) · local-first storage with search · about 900 automated tests.
+Flutter for Android and iOS from one codebase · on-device OCR (Google ML Kit) · local-first storage with search · over 1100 automated tests.
 
 <sub>Portfolio showcase. The application source is private. © 2026 Visa.</sub>
